@@ -1,0 +1,5 @@
+groq
+streamlit
+pandas
+scikit-learn
+python-dotenv
